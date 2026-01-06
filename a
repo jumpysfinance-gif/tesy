@@ -1,0 +1,1931 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 116 | Scripts: 30 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.LocalScript
+G2L["2"] = Instance.new("LocalScript", G2L["1"]);
+
+
+
+-- StarterGui.ScreenGui.Frame
+G2L["3"] = Instance.new("Frame", G2L["1"]);
+G2L["3"]["BorderSizePixel"] = 0;
+G2L["3"]["BackgroundColor3"] = Color3.fromRGB(8, 39, 25);
+G2L["3"]["Size"] = UDim2.new(0, 570, 0, 302);
+G2L["3"]["Position"] = UDim2.new(0.3178, 0, 0.31312, 0);
+G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["BackgroundTransparency"] = 0.5;
+
+
+-- StarterGui.ScreenGui.Frame.drag
+G2L["4"] = Instance.new("LocalScript", G2L["3"]);
+G2L["4"]["Name"] = [[drag]];
+
+
+-- StarterGui.ScreenGui.Frame.UICorner
+G2L["5"] = Instance.new("UICorner", G2L["3"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.UIStroke
+G2L["6"] = Instance.new("UIStroke", G2L["3"]);
+G2L["6"]["Color"] = Color3.fromRGB(255, 255, 255);
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel
+G2L["7"] = Instance.new("TextLabel", G2L["3"]);
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 50;
+G2L["7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["BackgroundTransparency"] = 1;
+G2L["7"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["Text"] = [[Voron]];
+G2L["7"]["Position"] = UDim2.new(0.04211, 0, 0, 0);
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel.UIStroke
+G2L["8"] = Instance.new("UIStroke", G2L["7"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Farm
+G2L["9"] = Instance.new("TextButton", G2L["3"]);
+G2L["9"]["BorderSizePixel"] = 0;
+G2L["9"]["TextSize"] = 30;
+G2L["9"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["9"]["BackgroundTransparency"] = 1;
+G2L["9"]["Size"] = UDim2.new(0, 124, 0, 38);
+G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["Text"] = [[Farm]];
+G2L["9"]["Name"] = [[Farm]];
+G2L["9"]["Position"] = UDim2.new(0.02105, 0, 0.18543, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Farm.LocalScript
+G2L["a"] = Instance.new("LocalScript", G2L["9"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Farm.UICorner
+G2L["b"] = Instance.new("UICorner", G2L["9"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Farm.UIStroke
+G2L["c"] = Instance.new("UIStroke", G2L["9"]);
+G2L["c"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.Farm.UIStroke
+G2L["d"] = Instance.new("UIStroke", G2L["9"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Dupe
+G2L["e"] = Instance.new("TextButton", G2L["3"]);
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["TextSize"] = 30;
+G2L["e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["e"]["BackgroundTransparency"] = 1;
+G2L["e"]["Size"] = UDim2.new(0, 124, 0, 38);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["Text"] = [[Dupe]];
+G2L["e"]["Name"] = [[Dupe]];
+G2L["e"]["Position"] = UDim2.new(0.02105, 0, 0.34106, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Dupe.LocalScript
+G2L["f"] = Instance.new("LocalScript", G2L["e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Dupe.UICorner
+G2L["10"] = Instance.new("UICorner", G2L["e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Dupe.UIStroke
+G2L["11"] = Instance.new("UIStroke", G2L["e"]);
+G2L["11"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["11"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.Dupe.UIStroke
+G2L["12"] = Instance.new("UIStroke", G2L["e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Stats
+G2L["13"] = Instance.new("TextButton", G2L["3"]);
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextSize"] = 30;
+G2L["13"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["13"]["BackgroundTransparency"] = 1;
+G2L["13"]["Size"] = UDim2.new(0, 124, 0, 38);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[Stats]];
+G2L["13"]["Name"] = [[Stats]];
+G2L["13"]["Position"] = UDim2.new(0.02105, 0, 0.49669, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Stats.LocalScript
+G2L["14"] = Instance.new("LocalScript", G2L["13"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Stats.UICorner
+G2L["15"] = Instance.new("UICorner", G2L["13"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Stats.UIStroke
+G2L["16"] = Instance.new("UIStroke", G2L["13"]);
+G2L["16"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["16"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.Stats.UIStroke
+G2L["17"] = Instance.new("UIStroke", G2L["13"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Teleport
+G2L["18"] = Instance.new("TextButton", G2L["3"]);
+G2L["18"]["BorderSizePixel"] = 0;
+G2L["18"]["TextSize"] = 30;
+G2L["18"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["18"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["18"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["18"]["BackgroundTransparency"] = 1;
+G2L["18"]["Size"] = UDim2.new(0, 124, 0, 38);
+G2L["18"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["Text"] = [[Teleport]];
+G2L["18"]["Name"] = [[Teleport]];
+G2L["18"]["Position"] = UDim2.new(0.02105, 0, 0.6457, 0);
+
+
+-- StarterGui.ScreenGui.Frame.Teleport.LocalScript
+G2L["19"] = Instance.new("LocalScript", G2L["18"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Teleport.UICorner
+G2L["1a"] = Instance.new("UICorner", G2L["18"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.Teleport.UIStroke
+G2L["1b"] = Instance.new("UIStroke", G2L["18"]);
+G2L["1b"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["1b"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.Teleport.UIStroke
+G2L["1c"] = Instance.new("UIStroke", G2L["18"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel
+G2L["1d"] = Instance.new("TextLabel", G2L["3"]);
+G2L["1d"]["BorderSizePixel"] = 0;
+G2L["1d"]["TextSize"] = 25;
+G2L["1d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1d"]["BackgroundTransparency"] = 1;
+G2L["1d"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1d"]["Text"] = [[]];
+G2L["1d"]["Position"] = UDim2.new(0.64912, 0, 0, 0);
+
+
+-- StarterGui.ScreenGui.Frame.TextLabel.LocalScript
+G2L["1e"] = Instance.new("LocalScript", G2L["1d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame
+G2L["1f"] = Instance.new("Frame", G2L["3"]);
+G2L["1f"]["Visible"] = false;
+G2L["1f"]["BorderSizePixel"] = 0;
+G2L["1f"]["BackgroundColor3"] = Color3.fromRGB(126, 255, 159);
+G2L["1f"]["Size"] = UDim2.new(0, 417, 0, 246);
+G2L["1f"]["Position"] = UDim2.new(0.26842, 0, 0.18543, 0);
+G2L["1f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1f"]["Name"] = [[FarmFrame]];
+G2L["1f"]["BackgroundTransparency"] = 0.9;
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Farm
+G2L["20"] = Instance.new("TextButton", G2L["1f"]);
+G2L["20"]["BorderSizePixel"] = 0;
+G2L["20"]["TextSize"] = 25;
+G2L["20"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["20"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["20"]["BackgroundTransparency"] = 0.9;
+G2L["20"]["Size"] = UDim2.new(0, 189, 0, 48);
+G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["Text"] = [[Farm (Max Size)]];
+G2L["20"]["Name"] = [[Farm]];
+G2L["20"]["Position"] = UDim2.new(0.02878, 0, 0.05691, 0);
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Farm.LocalScript
+G2L["21"] = Instance.new("LocalScript", G2L["20"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Farm.UICorner
+G2L["22"] = Instance.new("UICorner", G2L["20"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Farm.UIStroke
+G2L["23"] = Instance.new("UIStroke", G2L["20"]);
+G2L["23"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps
+G2L["24"] = Instance.new("TextButton", G2L["1f"]);
+G2L["24"]["BorderSizePixel"] = 0;
+G2L["24"]["TextSize"] = 25;
+G2L["24"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["24"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["24"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["24"]["BackgroundTransparency"] = 0.9;
+G2L["24"]["Size"] = UDim2.new(0, 189, 0, 48);
+G2L["24"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["24"]["Text"] = [[Fps]];
+G2L["24"]["Name"] = [[Fps]];
+G2L["24"]["Position"] = UDim2.new(0.02878, 0, 0.29268, 0);
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.LocalScript
+G2L["25"] = Instance.new("LocalScript", G2L["24"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.LocalScript
+G2L["26"] = Instance.new("LocalScript", G2L["24"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.UICorner
+G2L["27"] = Instance.new("UICorner", G2L["24"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.UIStroke
+G2L["28"] = Instance.new("UIStroke", G2L["24"]);
+G2L["28"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["28"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Equip
+G2L["29"] = Instance.new("TextButton", G2L["1f"]);
+G2L["29"]["BorderSizePixel"] = 0;
+G2L["29"]["TextSize"] = 25;
+G2L["29"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["29"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["29"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["29"]["BackgroundTransparency"] = 0.9;
+G2L["29"]["Size"] = UDim2.new(0, 189, 0, 48);
+G2L["29"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["29"]["Text"] = [[Equip]];
+G2L["29"]["Name"] = [[Equip]];
+G2L["29"]["Position"] = UDim2.new(0.5181, 0, 0.05539, 0);
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Equip.LocalScript
+G2L["2a"] = Instance.new("LocalScript", G2L["29"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Equip.UICorner
+G2L["2b"] = Instance.new("UICorner", G2L["29"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Equip.UIStroke
+G2L["2c"] = Instance.new("UIStroke", G2L["29"]);
+G2L["2c"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["2c"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Max Zoom
+G2L["2d"] = Instance.new("TextButton", G2L["1f"]);
+G2L["2d"]["BorderSizePixel"] = 0;
+G2L["2d"]["TextSize"] = 25;
+G2L["2d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2d"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["2d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2d"]["BackgroundTransparency"] = 0.9;
+G2L["2d"]["Size"] = UDim2.new(0, 189, 0, 48);
+G2L["2d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2d"]["Text"] = [[Max Zoom]];
+G2L["2d"]["Name"] = [[Max Zoom]];
+G2L["2d"]["Position"] = UDim2.new(0.25899, 0, 0.53659, 0);
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Max Zoom.LocalScript
+G2L["2e"] = Instance.new("LocalScript", G2L["2d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Max Zoom.UICorner
+G2L["2f"] = Instance.new("UICorner", G2L["2d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Max Zoom.UIStroke
+G2L["30"] = Instance.new("UIStroke", G2L["2d"]);
+G2L["30"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["30"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Day/Night
+G2L["31"] = Instance.new("TextButton", G2L["1f"]);
+G2L["31"]["BorderSizePixel"] = 0;
+G2L["31"]["TextSize"] = 25;
+G2L["31"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["31"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["31"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["31"]["BackgroundTransparency"] = 0.9;
+G2L["31"]["Size"] = UDim2.new(0, 189, 0, 48);
+G2L["31"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["31"]["Text"] = [[Day/Night]];
+G2L["31"]["Name"] = [[Day/Night]];
+G2L["31"]["Position"] = UDim2.new(0.51604, 0, 0.29065, 0);
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Day/Night.LocalScript
+G2L["32"] = Instance.new("LocalScript", G2L["31"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Day/Night.UICorner
+G2L["33"] = Instance.new("UICorner", G2L["31"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.FarmFrame.Day/Night.UIStroke
+G2L["34"] = Instance.new("UIStroke", G2L["31"]);
+G2L["34"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["34"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame
+G2L["35"] = Instance.new("Frame", G2L["3"]);
+G2L["35"]["Visible"] = false;
+G2L["35"]["BorderSizePixel"] = 0;
+G2L["35"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["35"]["Size"] = UDim2.new(0, 417, 0, 246);
+G2L["35"]["Position"] = UDim2.new(0.26842, 0, 0.18543, 0);
+G2L["35"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["35"]["Name"] = [[DupeFrame]];
+G2L["35"]["BackgroundTransparency"] = 0.9;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.100 Weights
+G2L["36"] = Instance.new("TextButton", G2L["35"]);
+G2L["36"]["BorderSizePixel"] = 0;
+G2L["36"]["TextSize"] = 25;
+G2L["36"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["36"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["36"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["36"]["BackgroundTransparency"] = 0.9;
+G2L["36"]["Size"] = UDim2.new(0, 194, 0, 46);
+G2L["36"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["36"]["Text"] = [[100 Weights]];
+G2L["36"]["Name"] = [[100 Weights]];
+G2L["36"]["Position"] = UDim2.new(0.01679, 0, 0.35772, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.100 Weights.LocalScript
+G2L["37"] = Instance.new("LocalScript", G2L["36"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.100 Weights.UICorner
+G2L["38"] = Instance.new("UICorner", G2L["36"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.100 Weights.UIStroke
+G2L["39"] = Instance.new("UIStroke", G2L["36"]);
+G2L["39"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["39"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.70 Weights
+G2L["3a"] = Instance.new("TextButton", G2L["35"]);
+G2L["3a"]["BorderSizePixel"] = 0;
+G2L["3a"]["TextSize"] = 25;
+G2L["3a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3a"]["BackgroundTransparency"] = 0.9;
+G2L["3a"]["Size"] = UDim2.new(0, 194, 0, 46);
+G2L["3a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3a"]["Text"] = [[70 Weights]];
+G2L["3a"]["Name"] = [[70 Weights]];
+G2L["3a"]["Position"] = UDim2.new(0.50839, 0, 0.14228, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.70 Weights.LocalScript
+G2L["3b"] = Instance.new("LocalScript", G2L["3a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.70 Weights.UICorner
+G2L["3c"] = Instance.new("UICorner", G2L["3a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.70 Weights.UIStroke
+G2L["3d"] = Instance.new("UIStroke", G2L["3a"]);
+G2L["3d"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["3d"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.TextLabel
+G2L["3e"] = Instance.new("TextLabel", G2L["35"]);
+G2L["3e"]["BorderSizePixel"] = 0;
+G2L["3e"]["TextSize"] = 25;
+G2L["3e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3e"]["BackgroundTransparency"] = 1;
+G2L["3e"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["3e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3e"]["Text"] = [[Presets]];
+G2L["3e"]["Position"] = UDim2.new(0.26619, 0, -0.04878, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.10 Weights
+G2L["3f"] = Instance.new("TextButton", G2L["35"]);
+G2L["3f"]["BorderSizePixel"] = 0;
+G2L["3f"]["TextSize"] = 25;
+G2L["3f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3f"]["BackgroundTransparency"] = 0.9;
+G2L["3f"]["Size"] = UDim2.new(0, 194, 0, 46);
+G2L["3f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3f"]["Text"] = [[10 Weights]];
+G2L["3f"]["Name"] = [[10 Weights]];
+G2L["3f"]["Position"] = UDim2.new(0.01679, 0, 0.14228, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.10 Weights.LocalScript
+G2L["40"] = Instance.new("LocalScript", G2L["3f"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.10 Weights.UICorner
+G2L["41"] = Instance.new("UICorner", G2L["3f"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.10 Weights.UIStroke
+G2L["42"] = Instance.new("UIStroke", G2L["3f"]);
+G2L["42"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["42"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.800 Weights
+G2L["43"] = Instance.new("TextButton", G2L["35"]);
+G2L["43"]["BorderSizePixel"] = 0;
+G2L["43"]["TextSize"] = 25;
+G2L["43"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["43"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["43"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["43"]["BackgroundTransparency"] = 0.9;
+G2L["43"]["Size"] = UDim2.new(0, 194, 0, 46);
+G2L["43"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["43"]["Text"] = [[800 Weights]];
+G2L["43"]["Name"] = [[800 Weights]];
+G2L["43"]["Position"] = UDim2.new(0.50839, 0, 0.35772, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.800 Weights.LocalScript
+G2L["44"] = Instance.new("LocalScript", G2L["43"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.800 Weights.UICorner
+G2L["45"] = Instance.new("UICorner", G2L["43"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.800 Weights.UIStroke
+G2L["46"] = Instance.new("UIStroke", G2L["43"]);
+G2L["46"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.AutoFarm
+G2L["47"] = Instance.new("TextButton", G2L["35"]);
+G2L["47"]["BorderSizePixel"] = 0;
+G2L["47"]["TextSize"] = 25;
+G2L["47"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["47"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["47"]["BackgroundTransparency"] = 0.9;
+G2L["47"]["Size"] = UDim2.new(0, 194, 0, 46);
+G2L["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["47"]["Text"] = [[Autofarm]];
+G2L["47"]["Name"] = [[AutoFarm]];
+G2L["47"]["Position"] = UDim2.new(0.27338, 0, 0.60569, 0);
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.AutoFarm.UICorner
+G2L["48"] = Instance.new("UICorner", G2L["47"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.DupeFrame.AutoFarm.UIStroke
+G2L["49"] = Instance.new("UIStroke", G2L["47"]);
+G2L["49"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame
+G2L["4a"] = Instance.new("Frame", G2L["3"]);
+G2L["4a"]["Visible"] = false;
+G2L["4a"]["BorderSizePixel"] = 0;
+G2L["4a"]["BackgroundColor3"] = Color3.fromRGB(126, 255, 159);
+G2L["4a"]["Size"] = UDim2.new(0, 417, 0, 246);
+G2L["4a"]["Position"] = UDim2.new(0.26842, 0, 0.18543, 0);
+G2L["4a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4a"]["Name"] = [[StatsFrame]];
+G2L["4a"]["BackgroundTransparency"] = 0.9;
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sps
+G2L["4b"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["4b"]["TextWrapped"] = true;
+G2L["4b"]["BorderSizePixel"] = 0;
+G2L["4b"]["TextSize"] = 25;
+G2L["4b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4b"]["BackgroundTransparency"] = 1;
+G2L["4b"]["Size"] = UDim2.new(0, 185, 0, 28);
+G2L["4b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4b"]["Text"] = [[Sps]];
+G2L["4b"]["Name"] = [[Sps]];
+G2L["4b"]["Position"] = UDim2.new(0.06416, 0, 0.18907, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sps.LocalScript
+G2L["4c"] = Instance.new("LocalScript", G2L["4b"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sps.UIStroke
+G2L["4d"] = Instance.new("UIStroke", G2L["4b"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sph
+G2L["4e"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["4e"]["TextWrapped"] = true;
+G2L["4e"]["BorderSizePixel"] = 0;
+G2L["4e"]["TextSize"] = 29;
+G2L["4e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4e"]["BackgroundTransparency"] = 1;
+G2L["4e"]["Size"] = UDim2.new(0, 188, 0, 19);
+G2L["4e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4e"]["Text"] = [[Spm]];
+G2L["4e"]["Name"] = [[Sph]];
+G2L["4e"]["Position"] = UDim2.new(0.5222, 0, 0.20533, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sph.LocalScript
+G2L["4f"] = Instance.new("LocalScript", G2L["4e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sph.UIStroke
+G2L["50"] = Instance.new("UIStroke", G2L["4e"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spd
+G2L["51"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["51"]["TextWrapped"] = true;
+G2L["51"]["BorderSizePixel"] = 0;
+G2L["51"]["TextSize"] = 29;
+G2L["51"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["51"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["51"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["51"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["51"]["BackgroundTransparency"] = 1;
+G2L["51"]["Size"] = UDim2.new(0, 186, 0, 33);
+G2L["51"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["51"]["Text"] = [[Spd]];
+G2L["51"]["Name"] = [[Spd]];
+G2L["51"]["Position"] = UDim2.new(0.06416, 0, 0.34553, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spd.LocalScript
+G2L["52"] = Instance.new("LocalScript", G2L["51"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spd.UIStroke
+G2L["53"] = Instance.new("UIStroke", G2L["51"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spmo
+G2L["54"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["54"]["TextWrapped"] = true;
+G2L["54"]["BorderSizePixel"] = 0;
+G2L["54"]["TextSize"] = 29;
+G2L["54"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["54"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["54"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["54"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["54"]["BackgroundTransparency"] = 1;
+G2L["54"]["Size"] = UDim2.new(0, 188, 0, 25);
+G2L["54"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["54"]["Text"] = [[Spmo]];
+G2L["54"]["Name"] = [[Spmo]];
+G2L["54"]["Position"] = UDim2.new(0.5222, 0, 0.3598, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spmo.LocalScript
+G2L["55"] = Instance.new("LocalScript", G2L["54"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spmo.UIStroke
+G2L["56"] = Instance.new("UIStroke", G2L["54"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Uptime
+G2L["57"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["57"]["TextWrapped"] = true;
+G2L["57"]["BorderSizePixel"] = 0;
+G2L["57"]["TextSize"] = 29;
+G2L["57"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["57"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["57"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["57"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["57"]["BackgroundTransparency"] = 1;
+G2L["57"]["Size"] = UDim2.new(0, 390, 0, 25);
+G2L["57"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["57"]["Text"] = [[Uptime]];
+G2L["57"]["Name"] = [[Uptime]];
+G2L["57"]["Position"] = UDim2.new(0.0186, 0, 0.0224, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Uptime.LocalScript
+G2L["58"] = Instance.new("LocalScript", G2L["57"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Uptime.UIStroke
+G2L["59"] = Instance.new("UIStroke", G2L["57"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spy
+G2L["5a"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["5a"]["TextWrapped"] = true;
+G2L["5a"]["BorderSizePixel"] = 0;
+G2L["5a"]["TextSize"] = 29;
+G2L["5a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5a"]["BackgroundTransparency"] = 1;
+G2L["5a"]["Size"] = UDim2.new(0, 185, 0, 25);
+G2L["5a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5a"]["Text"] = [[Spy]];
+G2L["5a"]["Name"] = [[Spy]];
+G2L["5a"]["Position"] = UDim2.new(0.06416, 0, 0.53459, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spy.LocalScript
+G2L["5b"] = Instance.new("LocalScript", G2L["5a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spy.UIStroke
+G2L["5c"] = Instance.new("UIStroke", G2L["5a"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Total
+G2L["5d"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["5d"]["TextWrapped"] = true;
+G2L["5d"]["BorderSizePixel"] = 0;
+G2L["5d"]["TextSize"] = 29;
+G2L["5d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5d"]["BackgroundTransparency"] = 1;
+G2L["5d"]["Size"] = UDim2.new(0, 188, 0, 25);
+G2L["5d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5d"]["Text"] = [[Total]];
+G2L["5d"]["Name"] = [[Total]];
+G2L["5d"]["Position"] = UDim2.new(0.5222, 0, 0.53459, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Total.LocalScript
+G2L["5e"] = Instance.new("LocalScript", G2L["5d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Total.UIStroke
+G2L["5f"] = Instance.new("UIStroke", G2L["5d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Ping
+G2L["60"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["60"]["TextWrapped"] = true;
+G2L["60"]["BorderSizePixel"] = 0;
+G2L["60"]["TextSize"] = 29;
+G2L["60"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["60"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["60"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["60"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["60"]["BackgroundTransparency"] = 1;
+G2L["60"]["Size"] = UDim2.new(0, 68, 0, 25);
+G2L["60"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["60"]["Text"] = [[Ping]];
+G2L["60"]["Name"] = [[Ping]];
+G2L["60"]["Position"] = UDim2.new(0.06416, 0, 0.82728, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Ping.LocalScript
+G2L["61"] = Instance.new("LocalScript", G2L["60"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Ping.UIStroke
+G2L["62"] = Instance.new("UIStroke", G2L["60"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.weights
+G2L["63"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["63"]["TextWrapped"] = true;
+G2L["63"]["BorderSizePixel"] = 0;
+G2L["63"]["TextSize"] = 29;
+G2L["63"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["63"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["63"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["63"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["63"]["BackgroundTransparency"] = 1;
+G2L["63"]["Size"] = UDim2.new(0, 187, 0, 25);
+G2L["63"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["63"]["Text"] = [[Dw's]];
+G2L["63"]["Name"] = [[weights]];
+G2L["63"]["Position"] = UDim2.new(0.5126, 0, 0.67687, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.weights.LocalScript
+G2L["64"] = Instance.new("LocalScript", G2L["63"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.weights.UIStroke
+G2L["65"] = Instance.new("UIStroke", G2L["63"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Gained
+G2L["66"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["66"]["TextWrapped"] = true;
+G2L["66"]["BorderSizePixel"] = 0;
+G2L["66"]["TextSize"] = 29;
+G2L["66"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["66"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["66"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["BackgroundTransparency"] = 1;
+G2L["66"]["Size"] = UDim2.new(0, 187, 0, 25);
+G2L["66"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["66"]["Text"] = [[Gain]];
+G2L["66"]["Name"] = [[Gained]];
+G2L["66"]["Position"] = UDim2.new(0.06416, 0, 0.67687, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Gained.LocalScript
+G2L["67"] = Instance.new("LocalScript", G2L["66"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.Gained.UIStroke
+G2L["68"] = Instance.new("UIStroke", G2L["66"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.fps
+G2L["69"] = Instance.new("TextLabel", G2L["4a"]);
+G2L["69"]["TextWrapped"] = true;
+G2L["69"]["BorderSizePixel"] = 0;
+G2L["69"]["TextSize"] = 29;
+G2L["69"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["69"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["69"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["69"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["69"]["BackgroundTransparency"] = 1;
+G2L["69"]["Size"] = UDim2.new(0, 68, 0, 25);
+G2L["69"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["69"]["Text"] = [[Ping]];
+G2L["69"]["Name"] = [[fps]];
+G2L["69"]["Position"] = UDim2.new(0.5126, 0, 0.82728, 0);
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.fps.LocalScript
+G2L["6a"] = Instance.new("LocalScript", G2L["69"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.StatsFrame.fps.UIStroke
+G2L["6b"] = Instance.new("UIStroke", G2L["69"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame
+G2L["6c"] = Instance.new("Frame", G2L["3"]);
+G2L["6c"]["Visible"] = false;
+G2L["6c"]["BorderSizePixel"] = 0;
+G2L["6c"]["BackgroundColor3"] = Color3.fromRGB(126, 255, 159);
+G2L["6c"]["Size"] = UDim2.new(0, 417, 0, 246);
+G2L["6c"]["Position"] = UDim2.new(0.26842, 0, 0.18543, 0);
+G2L["6c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6c"]["Name"] = [[TeleportFrame]];
+G2L["6c"]["BackgroundTransparency"] = 0.9;
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp safezone
+G2L["6d"] = Instance.new("TextButton", G2L["6c"]);
+G2L["6d"]["BorderSizePixel"] = 0;
+G2L["6d"]["TextSize"] = 25;
+G2L["6d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6d"]["BackgroundColor3"] = Color3.fromRGB(0, 156, 0);
+G2L["6d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6d"]["BackgroundTransparency"] = 0.9;
+G2L["6d"]["Size"] = UDim2.new(0, 192, 0, 50);
+G2L["6d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6d"]["Text"] = [[ Tp Safezone]];
+G2L["6d"]["Name"] = [[tp safezone]];
+G2L["6d"]["Position"] = UDim2.new(0.02158, 0, 0.04878, 0);
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp safezone.LocalScript
+G2L["6e"] = Instance.new("LocalScript", G2L["6d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp safezone.UICorner
+G2L["6f"] = Instance.new("UICorner", G2L["6d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp safezone.UIStroke
+G2L["70"] = Instance.new("UIStroke", G2L["6d"]);
+G2L["70"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["70"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp high af
+G2L["71"] = Instance.new("TextButton", G2L["6c"]);
+G2L["71"]["BorderSizePixel"] = 0;
+G2L["71"]["TextSize"] = 25;
+G2L["71"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["71"]["BackgroundColor3"] = Color3.fromRGB(0, 156, 0);
+G2L["71"]["FontFace"] = Font.new([[rbxasset://fonts/families/Guru.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["71"]["BackgroundTransparency"] = 0.9;
+G2L["71"]["Size"] = UDim2.new(0, 192, 0, 50);
+G2L["71"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["71"]["Text"] = [[ Tp High Af]];
+G2L["71"]["Name"] = [[tp high af]];
+G2L["71"]["Position"] = UDim2.new(0.50839, 0, 0.04878, 0);
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp high af.LocalScript
+G2L["72"] = Instance.new("LocalScript", G2L["71"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp high af.UICorner
+G2L["73"] = Instance.new("UICorner", G2L["71"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp high af.UIStroke
+G2L["74"] = Instance.new("UIStroke", G2L["71"]);
+G2L["74"]["Color"] = Color3.fromRGB(255, 255, 255);
+G2L["74"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- StarterGui.ScreenGui.LocalScript
+local function C_2()
+local script = G2L["2"];
+	
+end;
+task.spawn(C_2);
+-- StarterGui.ScreenGui.Frame.drag
+local function C_4()
+local script = G2L["4"];
+	local UIS = game:GetService("UserInputService")
+	local frame = script.Parent
+	
+	local dragToggle = nil
+	local dragSpeed = 0.1
+	local dragStart = nil
+	local startPos = nil
+	
+	local function updateInput(input)
+		local delta = input.Position - dragStart
+		local position = UDim2.new(startPos.X.Scale,startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		game:GetService("TweenService"):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+			dragToggle = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragToggle = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			if dragToggle then
+				updateInput(input)
+			end
+		end
+	end)
+end;
+task.spawn(C_4);
+-- StarterGui.ScreenGui.Frame.Farm.LocalScript
+local function C_a()
+local script = G2L["a"];
+	--Variables--
+	local a = script.Parent
+	local one = script.Parent.Parent.DupeFrame
+	local two = script.Parent.Parent.FarmFrame
+	local three = script.Parent.Parent.StatsFrame
+	local four = script.Parent.Parent.TeleportFrame
+	--Code--
+	a.MouseButton1Click:Connect(function()
+		one.Visible = false
+		two.Visible = true
+		three.Visible = false
+		four.Visible = false
+	end)
+end;
+task.spawn(C_a);
+-- StarterGui.ScreenGui.Frame.Dupe.LocalScript
+local function C_f()
+local script = G2L["f"];
+	--Variables--
+	local a = script.Parent
+	local one = script.Parent.Parent.DupeFrame
+	local two = script.Parent.Parent.FarmFrame
+	local three = script.Parent.Parent.StatsFrame
+	local four = script.Parent.Parent.TeleportFrame
+	--Code--
+	a.MouseButton1Click:Connect(function()
+		one.Visible = true
+		two.Visible = false
+		three.Visible = false
+		four.Visible = false
+	end)
+end;
+task.spawn(C_f);
+-- StarterGui.ScreenGui.Frame.Stats.LocalScript
+local function C_14()
+local script = G2L["14"];
+	--Variables--
+	local a = script.Parent
+	local one = script.Parent.Parent.DupeFrame
+	local two = script.Parent.Parent.FarmFrame
+	local three = script.Parent.Parent.StatsFrame
+	local four = script.Parent.Parent.TeleportFrame
+	--Code--
+	a.MouseButton1Click:Connect(function()
+		one.Visible = false
+		two.Visible = false
+		three.Visible = true
+		four.Visible = false
+	end)
+end;
+task.spawn(C_14);
+-- StarterGui.ScreenGui.Frame.Teleport.LocalScript
+local function C_19()
+local script = G2L["19"];
+	--Variables--
+	local a = script.Parent
+	local one = script.Parent.Parent.DupeFrame
+	local two = script.Parent.Parent.FarmFrame
+	local three = script.Parent.Parent.StatsFrame
+	local four = script.Parent.Parent.TeleportFrame
+	--Code--
+	a.MouseButton1Click:Connect(function()
+		one.Visible = false
+		two.Visible = false
+		three.Visible = false
+		four.Visible = true
+	end)
+end;
+task.spawn(C_19);
+-- StarterGui.ScreenGui.Frame.TextLabel.LocalScript
+local function C_1e()
+local script = G2L["1e"];
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local textLabel = script.Parent -- assuming the LocalScript is a child of the TextLabel
+	textLabel.Text = "Welcome, " .. player.DisplayName .. "!"
+	
+end;
+task.spawn(C_1e);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Farm.LocalScript
+local function C_21()
+local script = G2L["21"];
+	local button = script.Parent
+	
+	local running = false 
+	
+	local function onButtonClicked()
+		if running then return end
+		running = true
+	
+		game:GetService("StarterGui"):SetCore("SendNotification", {
+			Title = "Equipped All Weights, Farming Starting Soon!",
+			Text = "Enjoy!",
+			Icon = "rbxassetid://1234567890"
+		})
+	
+		local Stats = game:GetService("Stats")
+		local Players = game:GetService("Players")
+		local Player = Players.LocalPlayer
+	
+		-- Safe ping getter
+		local function getPing()
+			local network = Stats:FindFirstChild("Network")
+			if not network then return 0 end
+	
+			local serverStats = network:FindFirstChild("ServerStatsItem") or network:FindFirstChild("ServerStatsItem_")
+			if not serverStats then return 0 end
+	
+			local pingItem = serverStats:FindFirstChild("Data Ping") or serverStats:FindFirstChild("Data Ping (ms)")
+			if not pingItem then return 0 end
+	
+			local success, ping = pcall(function()
+				return pingItem:GetValue()
+			end)
+	
+			return success and ping or 0
+		end
+	
+		local PING_STOP = 25000
+		local PING_RESUME = 1000
+	
+		while running do
+			local ping = getPing()
+	
+			if ping >= PING_STOP then
+				warn("High ping detected (" .. ping .. " ms). Pausing...")
+				repeat
+					task.wait(2)
+					ping = getPing()
+				until ping <= PING_RESUME
+				print("Ping recovered (" .. ping .. " ms). Resuming.")
+			end
+	
+			if Player.Character then
+				for _, v in pairs(Player.Character:GetChildren()) do
+					if v:IsA("Tool") and v.Name == "Double Weight" then
+						v:Activate()
+					end
+				end
+			end
+	
+			task.wait(0.6)
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_21);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.LocalScript
+local function C_25()
+local script = G2L["25"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Deleted Not Need Objects", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local lighting = game:GetService("Lighting")
+	
+		local atmosphere = lighting:FindFirstChildOfClass("Atmosphere")
+		if atmosphere then
+			atmosphere:Destroy()
+		end
+	
+		lighting.FogEnd = 100000
+	
+	
+	
+		local player = game:GetService("Players").LocalPlayer
+		local hud = player:FindFirstChild("PlayerGui"):FindFirstChild("HUD")
+	
+		if hud then
+			local frame = hud:FindFirstChild("Frame")
+			if frame then
+				for _, v in pairs(frame:GetChildren()) do
+					if v.Name ~= "StrengthHolder" then
+						v:Destroy()
+					end
+				end
+			end
+	
+			local strengthHolder = frame:FindFirstChild("StrengthHolder")
+			if strengthHolder then
+				for _, obj in pairs(strengthHolder:GetChildren()) do
+					if obj:IsA("ImageLabel") or obj:IsA("LocalScript") then
+						obj:Destroy()
+					end
+				end
+			end
+		end
+	
+		local replicatedFirst = game:GetService("ReplicatedFirst")
+		local tourneyQ = replicatedFirst:FindFirstChild("TourneyQ")
+	
+		if tourneyQ then
+			tourneyQ:Destroy()
+		end
+	
+		game:GetService("Players").LocalPlayer.PlayerGui.HUD:Destroy()
+	
+	
+	
+	
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_25);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Fps.LocalScript
+local function C_26()
+local script = G2L["26"];
+	local AntiAfk = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Anti Afk!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		AntiAfk.MouseButton1Click:connect(function()
+			local bb = game:service'VirtualUser'
+			game:service'Players'.LocalPlayer.Idled:connect(function()
+				bb:CaptureController()
+				bb:ClickButton2(Vector2.new())
+			end)
+			AntiAfk.Text = "AntiAfk"
+			AntiAfk.TextColor3 = Color3.fromRGB(255, 255, 255)
+			wait(0.6)
+			AntiAfk.Text = "AntiAfk"
+			AntiAfk.TextColor3 = Color3.fromRGB(255, 255, 255)
+		end)
+	
+	
+	
+	
+	
+	end
+	
+	
+	AntiAfk.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_26);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Equip.LocalScript
+local function C_2a()
+local script = G2L["2a"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	local function onButtonClicked()
+		game:GetService("StarterGui"):SetCore("SendNotification", {
+			Title = "Equipping All Weights...",
+			Text = "Enjoy!",
+			Icon = "rbxassetid://1234567890"
+		})
+	
+		task.spawn(function()
+			while true do
+				for _, v in pairs(player.Backpack:GetChildren()) do
+					if v.Name == "Double Weight" then
+						v.Parent = player.Character
+					end
+				end
+				task.wait(1) -- wait 1 second before looping again (you can change this)
+			end
+		end)
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_2a);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Max Zoom.LocalScript
+local function C_2e()
+local script = G2L["2e"];
+	local FOV = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "1000 Zoom Distance!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local players = game:GetService("Players")
+		local player = players.LocalPlayer
+	
+	
+	
+		local FOV = script.Parent 
+		if player then
+			player.CameraMaxZoomDistance = 1000
+			FOV.Text = "Max Zoom"
+			FOV.TextColor3 = Color3.fromRGB(255, 255, 255)
+			wait(0.6)
+			FOV.Text = "Max Zoom"
+			FOV.TextColor3 = Color3.fromRGB(255, 255, 255)
+		end
+	
+	
+	
+	
+	
+	end
+	
+	
+	FOV.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_2e);
+-- StarterGui.ScreenGui.Frame.FarmFrame.Day/Night.LocalScript
+local function C_32()
+local script = G2L["32"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Day/Night Activated", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local lighting = game:GetService("Lighting")
+		local isDayTime = true
+		if isDayTime then
+			lighting.ClockTime = 5.5
+			isDayTime = false
+		else
+			lighting.ClockTime = 14
+			isDayTime = true
+		end
+	
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_32);
+-- StarterGui.ScreenGui.Frame.DupeFrame.100 Weights.LocalScript
+local function C_37()
+local script = G2L["37"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Executed Dupe Script!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local Player = game.Players.LocalPlayer
+		local Market = game:GetService("MarketplaceService")
+		_G.Target = 100
+	
+		for i = _G.Target, 0, -1 do
+			Market:SignalPromptGamePassPurchaseFinished(Player, 5949054, true)
+			wait(1)
+		end
+	
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_37);
+-- StarterGui.ScreenGui.Frame.DupeFrame.70 Weights.LocalScript
+local function C_3b()
+local script = G2L["3b"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Executed Dupe Script!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local Player = game.Players.LocalPlayer
+		local Market = game:GetService("MarketplaceService")
+		_G.Target = 70
+	
+		for i = _G.Target, 0, -1 do
+			Market:SignalPromptGamePassPurchaseFinished(Player, 5949054, true)
+			wait(1)
+		end
+	
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_3b);
+-- StarterGui.ScreenGui.Frame.DupeFrame.10 Weights.LocalScript
+local function C_40()
+local script = G2L["40"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Executed Dupe Script!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local Player = game.Players.LocalPlayer
+		local Market = game:GetService("MarketplaceService")
+		_G.Target = 10
+	
+		for i = _G.Target, 0, -1 do
+			Market:SignalPromptGamePassPurchaseFinished(Player, 5949054, true)
+			wait(1)
+		end
+	
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_40);
+-- StarterGui.ScreenGui.Frame.DupeFrame.800 Weights.LocalScript
+local function C_44()
+local script = G2L["44"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Executed Dupe Script!", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local Player = game.Players.LocalPlayer
+		local Market = game:GetService("MarketplaceService")
+		_G.Target = 800
+	
+		for i = _G.Target, 0, -1 do
+			Market:SignalPromptGamePassPurchaseFinished(Player, 5949054, true)
+			wait(1)
+		end
+	
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_44);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sps.LocalScript
+local function C_4c()
+local script = G2L["4c"];
+	local label = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local leaderstats = player:WaitForChild("leaderstats")
+	local strengthStat = leaderstats:WaitForChild("Strength")
+	local index = -1
+	
+	local function shortFormat(n)
+		if n >= 1e12 then
+			return string.format("%.2fT", n / 1e12)
+		elseif n >= 1e9 then
+			return string.format("%.2fB", n / 1e9)
+		elseif n >= 1e6 then
+			return string.format("%.2fM", n / 1e6)
+		elseif n >= 1e3 then
+			return string.format("%.2fK", n / 1e3)
+		else
+			return tostring(math.floor(n))
+		end
+	end
+	
+	while true do
+		index += 1
+		local before = strengthStat.Value
+		task.wait(1)
+	
+		if index <= 3 then
+			label.Text = "..."
+		else
+			local sps = strengthStat.Value - before
+			label.Text = "Sps = " .. shortFormat(sps)
+		end
+	end
+	
+end;
+task.spawn(C_4c);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Sph.LocalScript
+local function C_4f()
+local script = G2L["4f"];
+	local label = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local leaderstats = player:WaitForChild("leaderstats")
+	local strengthStat = leaderstats:WaitForChild("Strength")
+	local index = -1
+	
+	local function shortFormat(n)
+		if n >= 1e12 then
+			return string.format("%.2fT", n / 1e12)
+		elseif n >= 1e9 then
+			return string.format("%.2fB", n / 1e9)
+		elseif n >= 1e6 then
+			return string.format("%.2fM", n / 1e6)
+		elseif n >= 1e3 then
+			return string.format("%.2fK", n / 1e3)
+		else
+			return tostring(math.floor(n))
+		end
+	end
+	
+	while true do
+		index += 1
+		local before = strengthStat.Value
+		task.wait(1)
+	
+		if index <= 3 then
+			label.Text = "..."
+		else
+			local sps = strengthStat.Value - before
+			local sph = sps * 3600
+			label.Text = "Sph = " .. shortFormat(sph)
+		end
+	end
+	
+end;
+task.spawn(C_4f);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spd.LocalScript
+local function C_52()
+local script = G2L["52"];
+	local label = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local leaderstats = player:WaitForChild("leaderstats")
+	local strengthStat = leaderstats:WaitForChild("Strength")
+	local index = -1
+	
+	local function shortFormat(n)
+		if n >= 1e12 then
+			return string.format("%.2fT", n / 1e12)
+		elseif n >= 1e9 then
+			return string.format("%.2fB", n / 1e9)
+		elseif n >= 1e6 then
+			return string.format("%.2fM", n / 1e6)
+		elseif n >= 1e3 then
+			return string.format("%.2fK", n / 1e3)
+		else
+			return tostring(math.floor(n))
+		end
+	end
+	
+	while true do
+		index += 1
+		local before = strengthStat.Value
+		task.wait(1)
+	
+		if index <= 3 then
+			label.Text = "..."
+		else
+			local gainedPerSecond = strengthStat.Value - before
+			local gainedPerDay = gainedPerSecond * 86400
+	
+			label.Text = "Spd = " .. shortFormat(gainedPerDay)
+		end
+	end
+	
+end;
+task.spawn(C_52);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spmo.LocalScript
+local function C_55()
+local script = G2L["55"];
+	local label = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local leaderstats = player:WaitForChild("leaderstats")
+	local strengthStat = leaderstats:WaitForChild("Strength")
+	local index = -1
+	
+	local function shortFormat(n)
+		if n >= 1e12 then
+			return string.format("%.2fT", n / 1e12)
+		elseif n >= 1e9 then
+			return string.format("%.2fB", n / 1e9)
+		elseif n >= 1e6 then
+			return string.format("%.2fM", n / 1e6)
+		elseif n >= 1e3 then
+			return string.format("%.2fK", n / 1e3)
+		else
+			return tostring(math.floor(n))
+		end
+	end
+	
+	while true do
+		index += 1
+		local before = strengthStat.Value
+		task.wait(1)
+	
+		if index <= 3 then
+			label.Text = "..."
+		else
+			local gainedPerSecond = strengthStat.Value - before
+			local gainedPerMonth = gainedPerSecond * 2592000 -- 30 days
+	
+			label.Text = "Spm = " .. shortFormat(gainedPerMonth)
+		end
+	end
+	
+end;
+task.spawn(C_55);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Uptime.LocalScript
+local function C_58()
+local script = G2L["58"];
+	local label = script.Parent
+	local totalSeconds = 0
+	
+	while true do
+		task.wait(1)
+		totalSeconds += 1
+	
+		local months = math.floor(totalSeconds / (30 * 86400))
+		local weeks = math.floor((totalSeconds % (30 * 86400)) / (7 * 86400))
+		local days = math.floor((totalSeconds % (7 * 86400)) / 86400)
+		local hours = math.floor((totalSeconds % 86400) / 3600)
+		local minutes = math.floor((totalSeconds % 3600) / 60)
+		local seconds = totalSeconds % 60
+	
+		label.Text = string.format(
+			"%02dM %02dW %02dD %02d:%02d:%02d",
+			months,
+			weeks,
+			days,
+			hours,
+			minutes,
+			seconds
+		)
+	end
+	
+end;
+task.spawn(C_58);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Spy.LocalScript
+local function C_5b()
+local script = G2L["5b"];
+	local label = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local leaderstats = player:WaitForChild("leaderstats")
+	local strengthStat = leaderstats:WaitForChild("Strength")
+	local index = -1
+	
+	local function shortFormat(n)
+		if n >= 1e12 then
+			return string.format("%.2fT", n / 1e12)
+		elseif n >= 1e9 then
+			return string.format("%.2fB", n / 1e9)
+		elseif n >= 1e6 then
+			return string.format("%.2fM", n / 1e6)
+		elseif n >= 1e3 then
+			return string.format("%.2fK", n / 1e3)
+		else
+			return tostring(math.floor(n))
+		end
+	end
+	
+	while true do
+		index += 1
+		local before = strengthStat.Value
+		task.wait(1)
+	
+		if index <= 3 then
+			label.Text = "..."
+		else
+			local gainedPerSecond = strengthStat.Value - before
+			local gainedPerYear = gainedPerSecond * 31536000
+	
+			label.Text = "Spy = " .. shortFormat(gainedPerYear)
+		end
+	end
+	
+end;
+task.spawn(C_5b);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Total.LocalScript
+local function C_5e()
+local script = G2L["5e"];
+	local ts = script.Parent
+	
+	
+	local RunService = game:GetService("RunService")
+	local player = game.Players.LocalPlayer
+	local playerName = player.Name
+	local l = true
+	
+	RunService.Heartbeat:Connect(function()
+		if l then
+			local strength = game.ReplicatedStorage.Data[playerName].Strength.Value
+			local formattedStrength = strength
+	
+			if formattedStrength >= 1e12 then
+				formattedStrength = string.format("%.2fT", formattedStrength / 1e12)
+			elseif formattedStrength >= 1e9 then
+				formattedStrength = string.format("%.2fB", formattedStrength / 1e9)
+			elseif formattedStrength >= 1e6 then
+				formattedStrength = string.format("%.2fM", formattedStrength / 1e6)
+			elseif formattedStrength >= 1e3 then
+				formattedStrength = string.format("%.2fK", formattedStrength / 1e3)
+			end
+	
+			ts.Text = formattedStrength .. " | " .. strength
+		end
+	end)
+end;
+task.spawn(C_5e);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Ping.LocalScript
+local function C_61()
+local script = G2L["61"];
+	local textLabel = script.Parent
+	local Stats = game:GetService("Stats")
+	
+	local pingStat = Stats.Network.ServerStatsItem["Data Ping"]
+	
+	local function updatePing()
+		pcall(function()
+			if pingStat then
+				local ping = math.floor(pingStat:GetValue())
+				textLabel.Text = ping .. " ms"
+			end
+		end)
+	end
+	
+	
+	game:GetService("RunService").RenderStepped:Connect(updatePing)
+	
+	
+	updatePing()
+end;
+task.spawn(C_61);
+-- StarterGui.ScreenGui.Frame.StatsFrame.weights.LocalScript
+local function C_64()
+local script = G2L["64"];
+	local textLabel = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	local TARGET_TOOLNAME = "Double Weight"
+	
+	local function countDoubleWeights()
+		local count = 0
+	
+		-- Count in Backpack
+		local backpack = player:FindFirstChild("Backpack")
+		if backpack then
+			for _, item in ipairs(backpack:GetChildren()) do
+				if item:IsA("Tool") and item.Name == TARGET_TOOLNAME then
+					count = count + 1
+				end
+			end
+		end
+	
+		-- Count in Character
+		local character = player.Character or player.CharacterAdded:Wait()
+		for _, item in ipairs(character:GetChildren()) do
+			if item:IsA("Tool") and item.Name == TARGET_TOOLNAME then
+				count = count + 1
+			end
+		end
+	
+		return count
+	end
+	
+	local function update()
+		textLabel.Text = tostring(countDoubleWeights())
+	end
+	
+	-- Update when tool added/removed from backpack
+	player.Backpack.ChildAdded:Connect(update)
+	player.Backpack.ChildRemoved:Connect(update)
+	
+	-- Update when tool added/removed from character
+	local function connectCharacter(char)
+		char.ChildAdded:Connect(update)
+		char.ChildRemoved:Connect(update)
+		update()
+	end
+	
+	player.CharacterAdded:Connect(connectCharacter)
+	connectCharacter(player.Character or player.CharacterAdded:Wait())
+end;
+task.spawn(C_64);
+-- StarterGui.ScreenGui.Frame.StatsFrame.Gained.LocalScript
+local function C_67()
+local script = G2L["67"];
+	local textLabel = script.Parent
+	local player = game.Players.LocalPlayer
+	local strengthStat = player:FindFirstChild("leaderstats") and player.leaderstats:FindFirstChild("Strength")
+	local runService = game:GetService("RunService")
+	
+	if not strengthStat then
+		warn("Strength stat not found in leaderstats!")
+		return
+	end
+	
+	local lastStrength = strengthStat.Value
+	local totalStrengthGained = 0
+	
+	local function updateStrengthGained()
+		local currentStrength = strengthStat.Value
+		local strengthDifference = currentStrength - lastStrength
+		totalStrengthGained = totalStrengthGained + strengthDifference
+		lastStrength = currentStrength 
+	
+		textLabel.Text = " " .. totalStrengthGained
+	end
+	
+	
+	runService.RenderStepped:Connect(function()
+		updateStrengthGained()
+	end)
+	
+end;
+task.spawn(C_67);
+-- StarterGui.ScreenGui.Frame.StatsFrame.fps.LocalScript
+local function C_6a()
+local script = G2L["6a"];
+	
+	
+	local RunService = game:GetService("RunService")
+	local label = script.Parent
+	
+	local frames = 0
+	local lastTime = os.clock()
+	
+	RunService.RenderStepped:Connect(function()
+		frames += 1
+	
+		local currentTime = os.clock()
+		if currentTime - lastTime >= 1 then
+			local fps = math.floor(frames / (currentTime - lastTime))
+			label.Text = "FPS: " .. fps
+	
+			frames = 0
+			lastTime = currentTime
+		end
+	end)
+	
+end;
+task.spawn(C_6a);
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp safezone.LocalScript
+local function C_6e()
+local script = G2L["6e"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Tp'ed To SafeZone", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1938, 446, -5296)
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_6e);
+-- StarterGui.ScreenGui.Frame.TeleportFrame.tp high af.LocalScript
+local function C_72()
+local script = G2L["72"];
+	local button = script.Parent 
+	
+	
+	local function onButtonClicked()
+	
+		game:GetService("StarterGui"):SetCore("SendNotification",{
+			Title = "Tp'ed High AF", -- Required
+			Text = "Enjoy!", -- Required
+			Icon = "rbxassetid://1234567890" -- Optional
+		})
+	
+		local player = game.Players.LocalPlayer
+		local character = player.Character or player.CharacterAdded:Wait()
+		local hrp = character:WaitForChild("HumanoidRootPart")
+	
+		-- Create invisible platform 15,000 studs above the character
+		local platform = Instance.new("Part")
+		platform.Size = Vector3.new(1000, 1, 100)
+		platform.Anchored = true
+		platform.Transparency = 1 -- invisible
+		platform.CanCollide = true
+		platform.Position = hrp.Position + Vector3.new(0, 15000, 0)
+		platform.Name = "DontDeleteMe"
+		platform.Parent = workspace
+	
+		-- Teleport player 5 studs above the platform
+		hrp.CFrame = platform.CFrame + Vector3.new(0, 10, 0)
+	
+	end
+	
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+end;
+task.spawn(C_72);
+
+return G2L["1"], require;
